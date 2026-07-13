@@ -1,0 +1,6 @@
+{
+  "name": "我的世界语文图鉴",
+  "description": "融合《我的世界》像素方块风格与小学三年级上册人教版语文知识的现代图鉴风科普海报与趣味答题挑战程序。包含词语分类、修辞手法、标点符号、课文阅读等模块，支持四种难度答题、网页音效反馈和全对烟花特效。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
